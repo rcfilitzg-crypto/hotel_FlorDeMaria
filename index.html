@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hotel Flor de María – Descanso en Quetzaltenango</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Lato:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <!-- Header -->
+  <header>
+    <a href="#inicio" class="logo">Hotel Flor de María</a>
+    <nav>
+      <ul>
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#habitaciones">Habitaciones</a></li>
+        <li><a href="#servicios">Servicios</a></li>
+        <li><a href="#reservas">Reservas</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="#ubicacion">Ubicación</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="inicio" class="hero">
+    <div class="hero-content reveal">
+      <h1>Hotel Flor de María</h1>
+      <p>“Calidez, comodidad y momentos en familia.”</p>
+      <br>
+      <p>Fundado en 1998. Más de 27 años recibiendo a viajeros en un punto estratégico de Quetzaltenango.</p>
+      <br>
+      <p>🌟 Visión
+
+       Ser el hotel más acogedor para las familias y viajeros, reconocido por su calidez y hospitalidad, ofreciendo experiencias memorables que transmitan la esencia de un verdadero hogar fuera de casa.
+      <br>  
+       🌟 Misión
+
+       Brindar a nuestros huéspedes una estadía única, basada en la calidez humana, la hospitalidad y el respeto, garantizando comodidad, seguridad y un ambiente familiar donde cada huésped disfrute su estadia</p>
+      <br> 
+      <p>nuestros valores: hospitalidad, seguridad, calidad en el servicio</p>
+      <a href="#habitaciones" class="cta-button">Ver Habitaciones</a>
+    </div>
+  </section>
+
+  <!-- Habitaciones -->
+  <section id="habitaciones" class="section">
+    <h2 class="reveal">Nuestras Habitaciones</h2>
+    <p class="section-intro reveal">Tipos: Habitación sencilla y habitación doble. Todas cuentan con lo necesario para un buen descanso.</p>
+    <div class="rooms-grid">
+      <!-- Sencilla -->
+      <div class="room-card reveal">
+        <div class="room-image" aria-label="Habitación sencilla">🛏️</div>
+        <div class="room-content">
+          <h3>Habitación Sencilla</h3>
+          <p class="room-price">Q125 – Q150 <span class="per">por persona*</span></p>
+          <ul class="room-features">
+            <li>Baño privado</li>
+            <li>Agua caliente</li>
+            <li>Televisión</li>
+            <li>WiFi</li>
+          </ul>
+          <button class="book-btn" onclick="addToBooking('Habitación Sencilla (por persona)', 125)">Agregar a reservas</button>
+        </div>
+      </div>
+
+      <!-- Doble -->
+      <div class="room-card reveal">
+        <div class="room-image" aria-label="Habitación doble">🛌🛌</div>
+        <div class="room-content">
+          <h3>Habitación Doble</h3>
+          <p class="room-price">Q125 – Q150 <span class="per">por persona*</span></p>
+          <ul class="room-features">
+            <li>Baño privado</li>
+            <li>Agua caliente</li>
+            <li>Televisión</li>
+            <li>WiFi</li>
+          </ul>
+          <button class="book-btn" onclick="addToBooking('Habitación Doble (por persona)', 150)">Agregar a reservas</button>
+        </div>
+      </div>
+    </div>
+    <p class="tarifa-nota reveal">*Tarifa depende de la temporada.</p>
+  </section>
+
+  <!-- Servicios -->
+  <section id="servicios" class="section">
+    <h2 class="reveal">Servicios Incluidos</h2>
+    <div class="services-grid">
+      <div class="service-card reveal">
+        <div class="service-icon">🚿</div>
+        <h3>Baño privado</h3>
+        <p>Privacidad y comodidad para tu estancia.</p>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-icon">♨️</div>
+        <h3>Agua caliente</h3>
+        <p>Disponible en todas las habitaciones.</p>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-icon">📺</div>
+        <h3>Televisión</h3>
+        <p>Para relajarte después de tus actividades.</p>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-icon">📶</div>
+        <h3>WiFi</h3>
+        <p>Conéctate cuando lo necesites.</p>
+      </div>
+    </div>
+  </section>
+
+    <!-- Portafolio -->
+  <section id="portafolio" class="section">
+    <h2 class="reveal">Galería del Hotel</h2>
+    <div class="carousel reveal">
+      <div class="carousel-track">
+        <img src="1.jpg" alt="Foto restaurante 1">
+        <img src="2.jpg" alt="Foto restaurante 2">
+        <img src="3.jpg" alt="Foto restaurante 3">
+        <img src="4.jpg" alt="Foto restaurante 4">
+        <img src="5.jpg" alt="Foto restaurante 5">
+        <img src="6.jpg" alt="Foto restaurante 5">
+        <img src="7.jpg" alt="Foto restaurante 5">
+        <img src="8.jpg" alt="Foto restaurante 5">
+        <img src="9.jpg" alt="Foto restaurante 5">
+        <img src="12.jpg" alt="Foto restaurante 5">
+        <img src="13.jpg" alt="Foto restaurante 5">
+      </div>
+      <button class="carousel-btn prev" aria-label="Anterior">&#10094;</button>
+      <button class="carousel-btn next" aria-label="Siguiente">&#10095;</button>
+    </div>
+  </section>
+
+  <!-- Reservas -->
+  <section id="reservas" class="section">
+    <h2 class="reveal">Reservas</h2>
+    <div class="contact-form reveal">
+      <form id="reserva-form">
+        <div class="form-group">
+          <label for="res-nombre">Nombre completo del huésped</label>
+          <input type="text" id="res-nombre" name="nombre" required>
+        </div>
+        <div class="form-group">
+          <label for="res-telefono">Número de teléfono</label>
+          <input type="tel" id="res-telefono" name="telefono" required>
+        </div>
+        <div class="form-group">
+          <label for="res-personas">Cantidad de personas</label>
+          <input type="number" id="res-personas" name="personas" min="1" value="1" required>
+        </div>
+        <div class="form-group">
+          <label for="res-llegada">Fecha de llegada</label>
+          <input type="date" id="res-llegada" name="llegada" required>
+        </div>
+        <div class="form-group">
+          <label for="res-salida">Fecha de salida</label>
+          <input type="date" id="res-salida" name="salida" required>
+        </div>
+        <button type="submit" class="submit-btn">Enviar reserva por WhatsApp</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="section">
+    <h2 class="reveal">Preguntas Frecuentes</h2>
+    <div class="faq-list">
+      <!-- Reemplaza el texto de las preguntas/respuestas con las de tu foto -->
+      <details class="faq-item reveal">
+        <summary>¿Cuál es el horario de check-in y check-out?</summary>
+        <p>Check-in: 14:00 hrs· Check-out: 10:00 hrs.</p>
+      </details>
+      <details class="faq-item reveal">
+        <summary>¿El precio es por habitación o por persona?</summary>
+        <p>La tarifa es por persona y varía entre Q125 y Q150 según temporada.</p>
+      </details>
+      <details class="faq-item reveal">
+        <summary>¿Cuentan con parqueo?</summary>
+        <p>Sí, sujeto a disponibilidad .</p>
+      </details>
+      <details class="faq-item reveal">
+        <summary>¿Están cerca del IGSS?</summary>
+        <p>Sí, el IGSS está a menos de 5 minutos.</p>
+      </details>
+      <details class="faq-item reveal">
+        <summary>que encuentras cerca de nuestro hotel</summary>
+        <p>Cerro El Baúl (5.3 km), Parque Central (5 km), restaurantes y supermercados</p>
+      </details>
+    </div>
+  </section>
+
+  <!-- Ubicación / Mapa -->
+  <section id="ubicacion" class="section">
+    <h2 class="reveal">Ubicación</h2>
+    <div class="map-wrapper reveal">
+      <!-- Inserta aquí tu enlace de Google Maps compartido (iframe). 
+           Reemplaza el valor de src con el link que me diste. -->
+      <iframe 
+        title="Mapa Hotel Flor de María"
+          src="https://www.google.com/maps?q=Hotel%20Flor%20De%20Maria%2C%20Quetzaltenango%2C%20Guatemala&output=embed"
+        width="100%" height="360" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+      </iframe>
+    </div>
+    <ul class="nearby reveal">
+      <li><strong>Dirección:</strong> Avenida El Cenizal 3-10 zona 1</li>
+      <li><strong>Hospitales cercanos:</strong> IGSS a menos de 5 minutos</li>
+      <li><strong>Atracciones:</strong> Cerro El Baúl (5.3 km), Parque Central (5 km)</li>
+    </ul>
+  </section>
+
+  <!-- Icono de reservas -->
+  <div class="booking-icon" id="booking-toggle" title="Mis reservas">
+    📅
+  </div>
+
+  <!-- Panel de reservas (se conserva y mejora) -->
+  <div class="booking-panel" id="booking-panel">
+    <div class="booking-header">
+      <h2>Mis Reservas</h2>
+      <button class="close-booking" id="close-booking" aria-label="Cerrar">&times;</button>
+    </div>
+    <div class="booking-items" id="booking-items">
+      <p>No tienes reservas pendientes</p>
+    </div>
+    <div class="booking-footer">
+      <p>Total: Q<span id="booking-total">0.00</span></p>
+      <button class="submit-btn" id="confirm-booking">Confirmar por WhatsApp</button>
+    </div>
+  </div>
+
+  <!-- Contacto -->
+  <section id="contacto" class="section">
+    <h2 class="reveal">Contáctanos</h2>
+    <div class="contact-form reveal">
+      <div class="contact-info">
+        <p><strong>Teléfono:</strong> 5664 5206</p>
+        <p><strong>Correo:</strong> (pendiente)</p>
+        <p><strong>Facebook:</strong> <a href="#" target="_blank" rel="noopener">Visitar</a></p>
+      </div>
+      <form id="contacto-form">
+        <div class="form-group">
+          <label for="c-nombre">Nombre</label>
+          <input type="text" id="c-nombre" name="nombre" required>
+        </div>
+        <div class="form-group">
+          <label for="c-telefono">Teléfono</label>
+          <input type="tel" id="c-telefono" name="telefono">
+        </div>
+        <div class="form-group">
+          <label for="c-mensaje">Mensaje</label>
+          <textarea id="c-mensaje" name="mensaje" rows="4" required></textarea>
+        </div>
+        <button type="submit" class="submit-btn">Enviar por WhatsApp</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-content">
+      <div class="footer-section">
+        <h3>Hotel Flor de María</h3>
+        <p>Más de 27 años de experiencia en Quetzaltenango.</p>
+        <div class="social-links">
+          <a href="#" aria-label="Facebook">📘</a>
+        </div>
+      </div>
+      <div class="footer-section">
+        <h3>Contacto</h3>
+        <p>📞 5664 5206</p>
+        <p>📍 Avenida El Cenizal 3-10 zona 1</p>
+        <p>✉️ Correo: (pendiente)</p>
+      </div>
+      <div class="footer-section">
+        <h3>Explora</h3>
+        <p><a href="#habitaciones">Habitaciones</a></p>
+        <p><a href="#servicios">Servicios</a></p>
+        <p><a href="#reservas">Reservas</a></p>
+        <p><a href="#faq">FAQ</a></p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 Hotel Flor de María. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
